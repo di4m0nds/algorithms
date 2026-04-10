@@ -1,3 +1,3 @@
-# Algorithms
+# DSA Learning Repository
 
-Collection of resources and insights into fundamental Data Structures and Algorithms.
+> **Data Structures & Algorithms** — structured for interviews, projects, 
